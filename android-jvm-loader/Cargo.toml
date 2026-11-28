@@ -1,0 +1,12 @@
+[package]
+name = "android-jvm-loader"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Android OpenJDK runtime discovery and embedded JVM loader for Horizon Java Mod Mode"
+
+[lib]
+path = "src/lib.rs"
+
+[features]
+default = []
